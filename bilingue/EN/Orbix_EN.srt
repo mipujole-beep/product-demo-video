@@ -1,0 +1,84 @@
+1
+00:00:00,750 --> 00:00:04,748
+As your business grows, how do you keep
+track of everything?
+
+2
+00:00:06,780 --> 00:00:08,745
+Board minutes in an email.
+
+3
+00:00:08,745 --> 00:00:13,519
+A power of attorney in a folder. Where's the
+shareholder list?
+
+4
+00:00:13,760 --> 00:00:15,596
+It's hard to see the whole picture.
+
+5
+00:00:17,120 --> 00:00:20,284
+Orbix is your digital corporate secretary.
+
+6
+00:00:20,284 --> 00:00:23,319
+All your companies' records, in one place.
+
+7
+00:00:25,250 --> 00:00:30,207
+Open a company profile to review the details
+and check the original documents.
+
+8
+00:00:34,240 --> 00:00:36,300
+What needs your attention?
+
+9
+00:00:36,300 --> 00:00:40,236
+See the whole group at a glance and open any
+alert.
+
+10
+00:00:42,350 --> 00:00:43,696
+Who owns what?
+
+11
+00:00:43,696 --> 00:00:48,585
+Follow the ownership chain to see how each
+indirect stake is calculated.
+
+12
+00:00:52,100 --> 00:00:56,404
+Who can sign for the company, and up to what
+amount?
+
+13
+00:00:56,404 --> 00:00:59,459
+Check their authority and when it expires.
+
+14
+00:01:02,030 --> 00:01:04,982
+This demo simulates how AI can help.
+
+15
+00:01:04,982 --> 00:01:08,906
+You check each detail against the document
+and decide what to approve.
+
+16
+00:01:11,100 --> 00:01:14,856
+Spend less time searching and more time
+making decisions.
+
+17
+00:01:16,230 --> 00:01:18,017
+Orbix by Casiopea.
+
+18
+00:01:18,017 --> 00:01:20,686
+Your corporate world, in order.
+
+19
+00:01:20,890 --> 00:01:24,790
+Built during the Lawgic Hackathon in twenty
+twenty-six.
