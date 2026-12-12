@@ -1,0 +1,23 @@
+As your business grows, how do you keep track of everything?
+
+Board minutes in an email. A power of attorney in a folder. Where's the shareholder list?
+
+It's hard to see the whole picture.
+
+Orbix is your digital corporate secretary. All your companies' records, in one place.
+
+Open a company profile to review the details and check the original documents.
+
+What needs your attention? See the whole group at a glance and open any alert.
+
+Who owns what? Follow the ownership chain to see how each indirect stake is calculated.
+
+Who can sign for the company, and up to what amount? Check their authority and when it expires.
+
+This demo simulates how AI can help. You check each detail against the document and decide what to approve.
+
+Spend less time searching and more time making decisions.
+
+Orbix by Casiopea. Your corporate world, in order.
+
+Built during the Lawgic Hackathon in twenty twenty-six.
