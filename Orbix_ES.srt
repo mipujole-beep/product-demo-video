@@ -1,0 +1,87 @@
+1
+00:00:00,490 --> 00:00:05,740
+Cuando tu empresa crece,
+¿cómo mantienes en orden toda su información?
+
+2
+00:00:06,790 --> 00:00:12,180
+Un acta en el correo, un poder en otra carpeta…
+¿Y la lista de accionistas?
+
+3
+00:00:13,090 --> 00:00:16,090
+Así es difícil ver el panorama completo.
+
+4
+00:00:17,040 --> 00:00:20,180
+Orbix, tu secretaría corporativa digital.
+
+5
+00:00:20,870 --> 00:00:24,560
+Toda la información de tus empresas
+en un solo lugar.
+
+6
+00:00:25,100 --> 00:00:27,090
+Abre el expediente de una empresa.
+
+7
+00:00:28,440 --> 00:00:32,210
+Ahí puedes revisar sus datos
+y consultar los documentos originales.
+
+8
+00:00:34,590 --> 00:00:36,090
+¿Qué necesita tu atención?
+
+9
+00:00:37,370 --> 00:00:40,650
+En la matriz del grupo
+puedes abrir cada alerta.
+
+10
+00:00:42,240 --> 00:00:44,230
+¿Quién es dueño de qué?
+
+11
+00:00:45,780 --> 00:00:50,060
+Sigue la cadena de accionistas
+para ver cómo se calcula su participación indirecta.
+
+12
+00:00:51,880 --> 00:00:57,810
+¿Quién puede firmar por la empresa?
+¿Hasta cuándo y hasta por qué monto?
+
+13
+00:00:58,000 --> 00:01:01,780
+Revisa sus facultades
+y cuándo vence el poder.
+
+14
+00:01:02,130 --> 00:01:05,500
+Aquí simulamos el uso
+de inteligencia artificial.
+
+15
+00:01:06,140 --> 00:01:10,630
+Tú revisas los datos en el documento
+y decides si los apruebas.
+
+16
+00:01:10,940 --> 00:01:15,880
+Menos tiempo buscando información,
+más tiempo para tomar decisiones.
+
+17
+00:01:16,080 --> 00:01:18,443
+Orbix, by Casiopea.
+
+18
+00:01:18,630 --> 00:01:20,732
+Tu universo corporativo, en orden.
+
+19
+00:01:20,910 --> 00:01:24,725
+Desarrollado durante el
+Hackathon de Lawgic 2026.
