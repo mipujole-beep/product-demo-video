@@ -1,0 +1,1 @@
+{"private":true,"name":"orbix-vigente","scripts":{"render":"bash render.sh"},"dependencies":{"@napi-rs/canvas":"1.2.1"}}
